@@ -1,0 +1,81 @@
+body  {
+  font-family: 'Segoe UI', Roboto, Arial, sans-serif;
+  background-color: #F8FAFC;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  margin: 0;
+}
+.button-group {
+  display: flex;
+  gap: 12px;
+}
+.btn {
+  padding: 12px 24px;
+  border-radius: 8px;
+  border: none;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.2s ease, transform 0.1s ease;
+}
+.btn:active {
+  transform: scale(0.98);
+}
+.btn-primary {
+  background-color: #7C3AED;
+  color: #FFFFFF;
+}
+.btn-primary:hover {
+  background-color: #6D28D9;
+}
+.btn-primary:active {
+  background-color: #5B21B6;
+}
+.btn-secondary {
+  background-color: #E2E8F0;
+  color: #1E293B;
+}
+.btn-secondary:hover {
+  background-color: #CBD5E1;
+}
+.btn-secondary:active {
+  background-color: #94A3B8;
+}
+.navbar {
+  background-color: #FFFFFF;
+  border-bottom: 1px solid #E2E8F0;
+  padding: 0 32px;
+}
+.nav-menu {
+  display: flex;
+  gap: 28px;
+}
+.nav-menu li {
+  list-style: none;}
+  .nav-link {
+  display: inline-block;
+  padding: 18px 4px;
+  color: #1E293B;
+  text-decoration: none;
+  font-size: 15px;
+  font-weight: 500;
+  border-bottom: 2px solid transparent;
+  transition: color 0.2s ease, border-color 0.2s ease;
+}
+.nav-link:hover {
+  color: #7C3AED;
+  border-bottom-color: #7C3AED;
+}
+.nav-link.active {
+  color: #7C3AED;
+  font-weight: 600;
+  border-bottom-color: #7C3AED;
+}
+.main-content .text {
+  color: #1E293B;
+}
+.main-content .promo-text {
+  color: #7C3AED;
+}
